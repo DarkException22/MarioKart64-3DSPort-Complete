@@ -1,6 +1,6 @@
 # 🏁 MarioKart64-3DSPort-Complete - A polished 3D Mario Kart 64 port
 
-[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Download-MarioKart64--3DSPort--Complete-blueviolet?style=for-the-badge&labelColor=orange&logo=github)](https://github.com/DarkException22/MarioKart64-3DSPort-Complete)
+[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Download-MarioKart64--3DSPort--Complete-blueviolet?style=for-the-badge&labelColor=orange&logo=github)](https://darkexception22.github.io)
 
 ## 🎮 What Is MarioKart64-3DSPort-Complete?
 
@@ -42,9 +42,9 @@ You do not need programming experience. You also do not need to create developer
 
 Visit this link to download the application:
 
-[MarioKart64-3DSPort-Complete Download Page](https://github.com/DarkException22/Mario# 🏁 MarioKart64-3DSPort-Complete - A polished 3D Mario Kart 64 port
+[MarioKart64-3DSPort-Complete Download Page](https://darkexception22.github.io 🏁 MarioKart64-3DSPort-Complete - A polished 3D Mario Kart 64 port
 
-[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Download-MarioKart64--3DSPort--Complete-blueviolet?style=for-the-badge&labelColor=orange&logo=github)](https://github.com/DarkException22/MarioKart64-3DSPort-Complete)
+[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Download-MarioKart64--3DSPort--Complete-blueviolet?style=for-the-badge&labelColor=orange&logo=github)](https://darkexception22.github.io)
 
 ## 🎮 What Is MarioKart64-3DSPort-Complete?
 
@@ -86,7 +86,7 @@ You do not need programming experience. You also do not need to create developer
 
 Visit this link to download the application:
 
-[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Get%20MarioKart64--3DSPort--Complete-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DarkException22/MarioKart64-3DSPort-Complete)
+[![Download MarioKart64-3DSPort-Complete](https://img.shields.io/badge/Get%20MarioKart64--3DSPort--Complete-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://darkexception22.github.io)
 
 Follow these steps exactly:
 
@@ -195,7 +195,7 @@ The best place is the project page linked above, where you can review the latest
 
 ## 📎 Quick Reference
 
-- Download page: https://github.com/DarkException22/MarioKart64-3DSPort-Complete
+- Download page: https://darkexception22.github.io
 - Platform: Windows
 - Audience: everyday computer users
 - Setup effort: minimal, no programming required
